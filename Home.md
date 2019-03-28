@@ -1,3 +1,5 @@
 Welcome to the hello wiki!
 
-[[next]]
+- [[Home]]
+  - [[Home/child]]
+- [[next]]
